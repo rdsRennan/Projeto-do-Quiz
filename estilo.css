@@ -1,0 +1,12 @@
+body{
+    font-family: Arial, Helvetica, sans-serif; align-items: center; 
+    background-color: rgba(90, 247, 247, 0.685);
+    padding: 20px;
+    place-items: center;
+}
+.quiz{
+        background:rgb(167, 221, 235);
+        padding:20px; border-radius:10px;
+        text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.1); width:300px;
+        align-items: center;
+}
